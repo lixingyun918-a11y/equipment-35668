@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>非道路移动机械环保信息采集卡</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=yes"><meta name="robots" content="noindex"><title>非道路移动机械环保信息采集卡</title>
 <style>
 *{box-sizing:border-box}
 body{margin:15px auto;width:96%;max-width:1152px;font:.875rem/1.5 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;color:#343434;text-size-adjust:100%;-webkit-text-size-adjust:100%}
@@ -34,51 +34,47 @@ caption{text-align:left;padding-bottom:16px}
 #number>table col:nth-child(2){width:24%!important}
 #number>table col:nth-child(3){width:21%!important}
 #number>table col:nth-child(4){width:10%!important}
-@media(min-width:1050px){body{font-size:16px}nav a{padding:0 34px}p{font-size:18px}}
-@media(max-width:767px){
-body{width:calc(100% - 28px);margin:6px auto 24px}
-nav a{min-height:44px;padding:0 12px}
-nav b{padding:4px 8px;font-size:.9375rem}
-.info{display:flex;flex-direction:column;margin:18px auto;width:100%;gap:16px}
-.card{width:min(100%,412px)}
-.info table{transform:none}
-.info td{height:44px}
-#number>table,#number>table tbody,#number>table caption{display:block}
-#number>table colgroup{display:none}
-#number>table tbody{display:grid;grid-template-columns:30% 70%}
-#number>table tr{display:grid;grid-template-rows:repeat(5,minmax(40px,auto))}
-#number>table th,#number>table td{text-align:left;padding:9px 10px;border-width:0 1px 1px 0}
-#number>table tbody{border:1px solid #cad9e5}
-caption{padding-bottom:8px}
-.grid{display:block;margin:0}
-.labels{padding:10px}
-p{margin:14px 0 6px;font-size:.9375rem}
-}
-@media(max-width:355px){nav a{padding:0 7px}nav b{padding:4px 5px}body{font-size:.8125rem}}
 
-body{padding-bottom:env(safe-area-inset-bottom)}
-nav a{min-width:0;text-align:center}
+body{margin:1.5vw auto;font-size:min(1.45vw,17px);line-height:1.4;padding-bottom:env(safe-area-inset-bottom)}
+nav{padding:0}
+nav a{padding:0;width:14.45%;min-height:min(3.4vw,42px)}
+nav a+a{width:11.5%}
 nav a[aria-current=page]{background:#006fba;color:#aafff3}
-nav b{flex-shrink:0}
+nav b{font-size:clamp(14px,2.3vw,24px);line-height:1.25;padding:0 .7em}
+p{margin:1.8vw 1.65% .25vw;font-size:min(1.6vw,19px)}
+em{font-size:.8em}
+.card div{font-size:min(2.11vw,25px)}
+.card strong{font-size:min(3.32vw,40px)}
+.info td{height:min(4.85vw,58px)}
+td,th{padding:min(.86vw,10px) .3vw}
+caption{padding-bottom:1.45vw}
+.labels{padding-top:1.05vw}
+.labels img{margin:.3vw auto 1vw}
+.labels .grid>div:first-child img{aspect-ratio:537/383;object-fit:contain;background:#f1f2f3}
+.labels .grid>div:nth-child(2) img:first-of-type{object-fit:contain}
+.labels a:first-of-type img[alt="机械铭牌"]{aspect-ratio:537/313;background:#f1f2f3}
+.end{margin-top:1.6vw}
 @supports not (aspect-ratio:1/1){
 .card:before{content:"";display:block;padding-top:75.1%}
 .card div{position:absolute;top:0;width:100%}
 }
+
 @media(max-width:767px){
-.card{width:100%;max-width:412px;flex:none}
-.info{gap:0}
-.info table{margin-top:16px}
-.info td:first-child{width:35%;padding-left:4%}
-#number>table tbody{grid-template-rows:repeat(5,minmax(42px,auto));grid-auto-flow:column;grid-template-columns:34% 66%}
-#number>table tr{display:contents}
-#number>table th,#number>table td{display:flex;align-items:center;min-width:0}
+nav a{min-height:22px;font-size:2.12vw;width:18%;border-width:1px}
+nav a+a{width:15%}
+nav b{font-size:clamp(10px,2.8vw,16px)}
+body{font-size:1.64vw}
+.info td{padding:0 2%;height:4.85vw}
+.info td:first-child{padding-left:4%}
+.card{border-radius:1vw}
+.labels{border-width:1px}
+.end{border-width:2px}
+td,th{padding:.75vw .15vw}
+nav a{touch-action:manipulation}
 }
-@media(max-width:380px){nav a{padding:0 6px}}
-@media(max-width:340px){nav b{font-size:13px}}
-@media(orientation:landscape) and (max-height:500px){nav{position:static}}
 </style>
 <nav><a href="#">机械基本信息</a><a href="#number">环保号码</a><b>非官方</b></nav>
-<section id="number"><div class="info"><div class="card"><div>非道路移动机械环保信息采集卡</div><a href="album.svg"><img src="album.svg" alt="环保信息采集卡二维码"></a><strong>4-3BK35668</strong></div>
+<section id="number"><div class="info"><div class="card"><div>非道路移动机械环保信息采集卡</div><a href="album.svg?v=2"><img src="album.svg?v=2" alt="环保信息采集卡二维码"></a><strong>4-3BK35668</strong></div>
 <table><tr><td>环保号码</td><td>4-3BK35668</td></tr><tr><td>发证日期</td><td>2023-10-23 16:18:49</td></tr><tr><td>发证机构</td><td>唐山市生态环境局</td></tr><tr><td>状态</td><td>使用中</td></tr></table></div>
 <table><caption>历史记录</caption><colgroup><col style="width:106px"><col style="width:156px"><col style="width:138px"><col style="width:62px"><col></colgroup><tr><th>环保号码</th><th>发证日期</th><th>发证机构</th><th>状态</th><th>备注</th></tr><tr><td>4-3BK35668</td><td>2023-10-23 16:18:49</td><td>唐山市生态环境局</td><td>使用中</td><td></td></tr></table></section>
 <main style="padding-top:0.1px"><p><em>*</em>检测报告</p><p><em>*</em>机械机身不同角度照片，三张(前端、尾部、左侧或右侧45度照片——前左侧、前右侧或者后左侧、后右侧都可以)</p>
